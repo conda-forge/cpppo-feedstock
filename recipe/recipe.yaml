@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cpppo
-  version: "6.0.0"
+  version: "6.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/cpppo-${{ version }}.tar.gz
-  sha256: ec24b9b9bbca0e4333335d829646308540725a720e826547daa1ec5774bd3f68
+  sha256: 4615d63fd2b023dc01d3244ba9c3ea3e946917ebe69427b1e796f8388e2683c5
 
 build:
   number: 0
